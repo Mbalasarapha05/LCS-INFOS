@@ -1,0 +1,8 @@
+{
+  "name": "Espace Syndicat Pro",
+  "description": "A secure, modern portal for union members to access safety regulations, participate in votes, and interact with an AI-powered union assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
